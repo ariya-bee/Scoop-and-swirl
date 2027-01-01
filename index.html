@@ -15,7 +15,7 @@
         </div>
     </nav>
     <section class="hero"> <!--for separate styling-->
-         <img class="hero-image"src="C:\Users\ariya\happy scoop\image\icecream.jpg">
+         <img class="hero-image"src="image\icecream.jpg">
         <div class="hero-content">
         <h1>SCOOP & SWIRL</h1>
         <h1>A little scoop of happiness...</h1>
@@ -51,35 +51,35 @@
     <section>
         <h2>OUR FLAVOURS</h2>
         <div class="flavour-container"> <!--full flavour oth style cheyyan-->
-            <div class="flavour-card">
-                <img src="C:\Users\ariya\happy scoop\image\vannila.jpg" alt="error">
+            <div class="flavour-card" onclick="selectflavour('vannila')" >
+                <img src="image\vannila.jpg" alt="error">
                  <div class="flavour-details"><!--writings style cheyyan-->
                  <h3>Vanilla</h3>
-                 <p>₹35 per scoop</p>
+                 
                 </div>
             </div>
-             <div class="flavour-card">
-                <img src="C:\Users\ariya\happy scoop\image\chocolate.jpg" alt="error">
+            <div class="flavour-card" onclick="selectflavour('chocolate')">
+                <img src="image\chocolate.jpg" alt="error">
                 <div class="flavour-details">
                    <h3>Chocolate</h3>
-                   <p>₹35 per scoop</p>
                 </div>
             </div>
-             <div class="flavour-card">
-                <img src="C:\Users\ariya\happy scoop\image\strawberry.jpg" alt="error">
+             <div class="flavour-card" onclick="selectflavour('strawberry')">
+                <img src="image\strawberry.jpg" alt="error">
                <div class="flavour-details">
                  <h3>Strawberry</h3>
-                 <p>₹35 per scoop</p>
+                 
                </div>
             </div>
-            <div class="flavour-card">
-                <img src="C:\Users\ariya\happy scoop\image\pista.jpg" alt="error">
+            <div class="flavour-card" onclick="selectflavour('pistachio')">
+                <img src="image\pista.jpg" alt="error">
               <div class="flavour-details">
                  <h3>Pista</h3>
-                 <p>₹35 per scoop</p>
+                
              </div>
             </div>
         </div>
+        <div id="product-panel" hidden></div>
     </section>
     <section class="cart-section">
     <h2>SHOPPING CART</h2>
@@ -112,6 +112,6 @@ Scoop happiness. Swirl joy.</P>
     <h2>SCOOP & SWIRL</h2>
     <P>© 2026 Scoop & Swirl. All Rights Reserved.</P>
 </footer>
-    
+<script src="script.js"></script><!--connecting javascript using <script>-->
 </body>
 </html>
